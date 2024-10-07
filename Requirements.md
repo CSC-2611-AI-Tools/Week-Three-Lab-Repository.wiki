@@ -14,3 +14,8 @@ the same birthday.
 - [x] Benchmarking of the performance (timing it takes to run) the longest-running cell including an explanation of the difference in 
 performance between running on your laptop and the cluster.
 - [x] You can use magic commands such as %%time at the top of the cell to accomplish this. 
+
+## Note
+To make the Monte Carlo simulations work, you will need to create uniformly-distributed random numbers.  To do this in python, you can use 
+the “random” library by adding the following command at the top of your notebook: "import random"  Then you can generate an example random 
+birthday with this command: "random.randint(1,365)"
